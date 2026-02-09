@@ -40,7 +40,7 @@ export function CharactersSection() {
                       src={char.image.imageUrl}
                       alt={char.image.description}
                       fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="object-cover transition-transform duration-500 group-hover:scale-105 filter saturate-150 hue-rotate-[-30deg] contrast-125 brightness-75"
                       data-ai-hint={char.image.imageHint}
                       sizes="(max-width: 768px) 100vw, 33vw"
                     />

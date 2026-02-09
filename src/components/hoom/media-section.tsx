@@ -36,7 +36,7 @@ export function MediaSection() {
                       src={trailerImage.imageUrl}
                       alt={trailerImage.description}
                       fill
-                      className="object-cover opacity-60 group-hover:opacity-80 transition-opacity"
+                      className="object-cover opacity-60 group-hover:opacity-80 transition-opacity filter saturate-150 hue-rotate-[-30deg] contrast-125 brightness-75"
                       data-ai-hint={trailerImage.imageHint}
                       sizes="100vw"
                     />
@@ -57,7 +57,7 @@ export function MediaSection() {
                       src={img.imageUrl}
                       alt={img.description}
                       fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="object-cover transition-transform duration-500 group-hover:scale-105 filter saturate-150 hue-rotate-[-30deg] contrast-125 brightness-75"
                       data-ai-hint={img.imageHint}
                       sizes="(max-width: 768px) 100vw, 33vw"
                     />
