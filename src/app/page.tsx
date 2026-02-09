@@ -5,6 +5,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
+import { BloodDripBackground } from '@/components/hoom/blood-drip-background';
 
 const Section = ({ title, children, className }: { title: string; children: React.ReactNode; className?: string }) => (
   <section className={cn("py-16 md:py-24", className)}>
@@ -33,6 +34,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col min-h-screen bg-background relative overflow-hidden">
+      <BloodDripBackground />
       {/* Blood/3D Effects */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
         <div 
