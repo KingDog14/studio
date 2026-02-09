@@ -6,6 +6,7 @@ import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { BloodDripBackground } from '@/components/hoom/blood-drip-background';
+import { Heart } from 'lucide-react';
 
 const Section = ({ title, children, className }: { title: string; children: React.ReactNode; className?: string }) => (
   <section className={cn("py-16 md:py-24", className)}>
@@ -116,6 +117,10 @@ export default function Home() {
 
       <footer className="py-8 bg-background border-t border-border mt-16">
         <div className="container mx-auto px-4 md:px-6 text-center text-muted-foreground">
+          <div className="flex items-center justify-center gap-2 text-lg mb-4 text-foreground">
+            <span>Приветик Харче,</span>
+            <Heart className="text-red-500 animate-pulse" fill="currentColor" />
+          </div>
           <p className="text-sm text-muted-foreground/50 mt-4">
              &copy; {new Date().getFullYear()} STADO games studio. All rights reserved.
           </p>
