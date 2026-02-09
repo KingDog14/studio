@@ -3,55 +3,43 @@
     {
       "id": "character-1",
       "description": "A fierce warrior in demonic armor.",
-      "imageUrl": "https://images.unsplash.com/photo-1695055152319-338b24845112?w=400&h=600&fit=crop&q=80",
-      "imageHint": "space marine"
+      "imageUrl": "https://images.unsplash.com/photo-1569032397022-f04c3a3f5a50?w=400&h=600&fit=crop&q=80",
+      "imageHint": "warrior silhouette"
     },
     {
       "id": "character-2",
-      "description": "A demonic sorcerer casting a spell.",
-      "imageUrl": "https://images.unsplash.com/photo-1678252206979-58a494791559?w=400&h=600&fit=crop&q=80",
-      "imageHint": "demon sorcerer"
+      "description": "A powerful, ancient sorcerer who commands the sands and flames.",
+      "imageUrl": "https://images.unsplash.com/photo-1604198392236-907c1b5cea6a?w=400&h=600&fit=crop&q=80",
+      "imageHint": "fire monster"
     },
     {
       "id": "character-3",
-      "description": "A hulking monster from the depths of hell.",
-      "imageUrl": "https://images.unsplash.com/photo-1675276906233-a60216b5394a?w=400&h=600&fit=crop&q=80",
-      "imageHint": "demon monster"
-    },
-    {
-      "id": "world-1",
-      "description": "A desolate, fiery landscape from the world of HOOM.",
-      "imageUrl": "https://images.unsplash.com/photo-1599504623470-5057797ef25b?w=1080&q=80",
-      "imageHint": "hell landscape"
-    },
-    {
-      "id": "world-2",
-      "description": "Sci-fi hell architecture in HOOM.",
-      "imageUrl": "https://images.unsplash.com/photo-1698621430972-b63d639c00b3?w=1080&q=80",
-      "imageHint": "hell architecture"
+      "description": "A hulking brute made of stone and rage, guarding the forgotten citadels.",
+      "imageUrl": "https://images.unsplash.com/photo-1571714488344-436695033878?w=400&h=600&fit=crop&q=80",
+      "imageHint": "lava monster"
     },
     {
       "id": "screenshot-1",
       "description": "Gameplay screenshot showing intense first-person combat against demons.",
-      "imageUrl": "https://images.unsplash.com/photo-1635898391138-a00683058b38?w=1080&q=80",
-      "imageHint": "fps gameplay"
+      "imageUrl": "https://images.unsplash.com/photo-1545484848-c87a93551d72?w=1080&h=608&fit=crop&q=80",
+      "imageHint": "hell landscape"
     },
     {
       "id": "screenshot-2",
       "description": "Gameplay screenshot of a massive boss fight in a hellish arena.",
-      "imageUrl": "https://images.unsplash.com/photo-1675276906273-35074213d284?w=1080&q=80",
-      "imageHint": "demon boss"
+      "imageUrl": "https://images.unsplash.com/photo-1599504623470-5057797ef25b?w=1080&h=608&fit=crop&q=80",
+      "imageHint": "lava river"
     },
     {
       "id": "screenshot-3",
       "description": "Exploring a dark, atmospheric corridor.",
-      "imageUrl": "https://images.unsplash.com/photo-1618264359480-cf0d9501d528?w=1080&q=80",
-      "imageHint": "dark corridor"
+      "imageUrl": "https://images.unsplash.com/photo-1505527339732-231f1f005a8f?w=1080&h=608&fit=crop&q=80",
+      "imageHint": "volcano eruption"
     },
     {
       "id": "trailer-thumbnail",
       "description": "Thumbnail for the HOOM game trailer showing an epic demon battle.",
-      "imageUrl": "https://images.unsplash.com/photo-1598488352229-68b44b9718f7?w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1598488352229-68b44b9718f7?w=1280&h=720&fit=crop&q=80",
       "imageHint": "demon battle"
     }
   ]

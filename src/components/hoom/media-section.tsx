@@ -28,23 +28,25 @@ export function MediaSection() {
             <TabsTrigger value="screenshots">Screenshots</TabsTrigger>
           </TabsList>
           <TabsContent value="trailer" className="mt-8">
-            <Card className="border-primary/20 overflow-hidden">
-              <CardContent className="p-0 aspect-video relative flex items-center justify-center bg-black group cursor-pointer">
-                {trailerImage && (
-                  <Image
-                    src={trailerImage.imageUrl}
-                    alt={trailerImage.description}
-                    fill
-                    className="object-cover opacity-60 group-hover:opacity-80 transition-opacity"
-                    data-ai-hint={trailerImage.imageHint}
-                    sizes="100vw"
-                  />
-                )}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
-                <PlayCircle className="w-20 h-20 text-accent/80 group-hover:text-accent group-hover:scale-110 transition-all duration-300 z-10" />
-                <span className="sr-only">Play Trailer</span>
-              </CardContent>
-            </Card>
+            <a href="https://www.youtube.com/watch?v=Usmq_d31e1E" target="_blank" rel="noopener noreferrer">
+              <Card className="border-primary/20 overflow-hidden">
+                <CardContent className="p-0 aspect-video relative flex items-center justify-center bg-black group cursor-pointer">
+                  {trailerImage && (
+                    <Image
+                      src={trailerImage.imageUrl}
+                      alt={trailerImage.description}
+                      fill
+                      className="object-cover opacity-60 group-hover:opacity-80 transition-opacity"
+                      data-ai-hint={trailerImage.imageHint}
+                      sizes="100vw"
+                    />
+                  )}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                  <PlayCircle className="w-20 h-20 text-accent/80 group-hover:text-accent group-hover:scale-110 transition-all duration-300 z-10" />
+                  <span className="sr-only">Play Trailer</span>
+                </CardContent>
+              </Card>
+            </a>
           </TabsContent>
           <TabsContent value="screenshots" className="mt-8">
             <div className="grid md:grid-cols-3 gap-4">
