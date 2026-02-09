@@ -30,7 +30,7 @@ export function BloodDripBackground() {
   ];
 
   return (
-    <div className="fixed top-0 left-0 w-full h-full -z-20 pointer-events-none">
+    <div className="fixed top-0 left-0 w-full h-full -z-10 pointer-events-none">
       <svg width="100%" height="100%" viewBox="0 0 100 1000" preserveAspectRatio="none">
         {drippyPaths.map((drip, i) => {
           // Adjust progress based on delay so drips start at different times

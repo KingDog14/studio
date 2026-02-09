@@ -33,10 +33,10 @@ export default function Home() {
   const stores = ['Steam', 'Epic Games Store', 'PlayStation Network', 'Xbox Live Marketplace'];
 
   return (
-    <div className="flex flex-col min-h-screen bg-background relative overflow-hidden">
+    <div className="flex flex-col min-h-screen relative overflow-hidden">
       <BloodDripBackground />
       {/* Blood/3D Effects */}
-      <div className="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+      <div className="absolute top-0 left-0 w-full h-full overflow-hidden -z-20">
         <div 
           className="absolute -top-1/4 -left-1/4 w-1/2 h-1/2 bg-destructive/10 rounded-full animate-pulse"
           style={{ filter: 'blur(100px)'}}

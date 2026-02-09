@@ -2,7 +2,7 @@ import { Countdown } from './countdown';
 
 export function HeroSection() {
   return (
-    <section id="home" className="relative w-full min-h-[90vh] flex flex-col items-center justify-center bg-background text-foreground py-20 scroll-mt-[-4rem]">
+    <section id="home" className="relative w-full min-h-[90vh] flex flex-col items-center justify-center text-foreground py-20 scroll-mt-[-4rem]">
       <div className="absolute inset-0 bg-grid-pattern opacity-30"></div>
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-background/50 to-background"></div>
       <div className="container mx-auto px-4 md:px-6 text-center space-y-8 z-10">
