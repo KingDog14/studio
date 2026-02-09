@@ -2,10 +2,9 @@ import { Header } from '@/components/hoom/header';
 import { HeroSection } from '@/components/hoom/hero-section';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Card, CardContent } from '@/components/ui/card';
+import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 
 const Section = ({ title, children, className }: { title: string; children: React.ReactNode; className?: string }) => (
   <section className={cn("py-16 md:py-24", className)}>
@@ -31,27 +30,6 @@ export default function Home() {
   const screenshots = PlaceHolderImages;
 
   const stores = ['Steam', 'Epic Games Store', 'PlayStation Network', 'Xbox Live Marketplace'];
-
-  const reviews = [
-    {
-      name: "GamerPro",
-      source: "IGN",
-      quote: "Это именно тот адреналиновый взрыв, которого мы все ждали. HOOM возвращает лучшие традиции жанра!",
-      avatarUrl: "https://picsum.photos/seed/avatar1/100/100"
-    },
-    {
-      name: "HellSlayer_666",
-      source: "PC Gamer",
-      quote: "Кровь, кишки и демоны — идеальное сочетание. Разработчики знают, что нужно фанатам!",
-      avatarUrl: "https://picsum.photos/seed/avatar2/100/100"
-    },
-    {
-      name: "DoomFanatic",
-      source: "Steam Review",
-      quote: "Наконец-то достойный наследник DOOM. Быстро, брутально и невероятно весело.",
-      avatarUrl: "https://picsum.photos/seed/avatar3/100/100"
-    }
-  ];
 
   return (
     <div className="flex flex-col min-h-screen bg-background relative overflow-hidden">
@@ -109,39 +87,9 @@ export default function Home() {
                       sizes="(max-width: 1024px) 100vw, 33vw"
                     />
                   </div>
-                  <CardContent className="p-4">
-                    <p className="text-sm text-muted-foreground">{shot.description}</p>
-                  </CardContent>
                 </Card>
               ))}
             </div>
-          </Section>
-        </div>
-        
-        <div className="border-t border-primary/10 bg-card/50">
-          <Section title="Отзывы">
-             <div className="relative grid md:grid-cols-3 gap-8">
-                <div className="absolute inset-0 bg-gradient-to-r from-primary/10 via-accent/10 to-primary/10 blur-3xl opacity-40 -z-10 animate-pulse"></div>
-                {reviews.map(review => (
-                   <Card key={review.name} className="bg-card/70 backdrop-blur-sm border-primary/20">
-                      <CardContent className="p-6">
-                        <div className="flex items-center gap-4 mb-4">
-                          <Avatar>
-                            <AvatarImage src={review.avatarUrl} alt={review.name} />
-                            <AvatarFallback>{review.name.charAt(0)}</AvatarFallback>
-                          </Avatar>
-                          <div>
-                            <p className="font-bold text-foreground">{review.name}</p>
-                            <p className="text-sm text-muted-foreground">{review.source}</p>
-                          </div>
-                        </div>
-                        <blockquote className="italic border-l-2 border-accent pl-4 text-foreground/80">
-                          "{review.quote}"
-                        </blockquote>
-                      </CardContent>
-                   </Card>
-                ))}
-              </div>
           </Section>
         </div>
 
