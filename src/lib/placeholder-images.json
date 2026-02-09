@@ -1,22 +1,25 @@
 {
   "placeholderImages": [
     {
-      "id": "new-screenshot-1",
-      "description": "Страшный демон несётся прямо на вас",
-      "imageUrl": "https://images.unsplash.com/photo-1601607221838-dcedf80b1186?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZW1vbiUyMHJ1bm5pbmd8ZW58MHx8fHwxNzcwNTk3ODUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "demon running"
+      "id": "screenshot-1",
+      "title": "Демон пробегает мимо игрока",
+      "description": "Страшный демон несётся прямо на вас.",
+      "imageUrl": "https://images.unsplash.com/photo-1764423348096-745084522e33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZW1vbiUyMGhlbGwlMjBydW5uaW5nfGVufDB8fHx8MTc3MDU5ODI1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "demon hell running"
     },
     {
-      "id": "new-screenshot-2",
-      "description": "Выстрел из гранатомёта разрывает группу врагов",
-      "imageUrl": "https://images.unsplash.com/photo-1755874099396-7f8ce69070d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxncmVuYWRlJTIwbGF1bmNoZXIlMjBleHBsb3Npb258ZW58MHx8fHwxNzcwNTk3ODUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "grenade launcher explosion"
+      "id": "screenshot-2",
+      "title": "Игрок стреляет из гранатомёта",
+      "description": "Выстрел из гранатомёта разрывает группу врагов.",
+      "imageUrl": "https://images.unsplash.com/photo-1563439633552-1d4b7be86090?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxleHBsb3Npb24lMjBzY2ktZmklMjBiYXR0bGV8ZW58MHx8fHwxNzcwNTk4MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "explosion sci-fi battle"
     },
     {
-      "id": "new-screenshot-3",
-      "description": "Совместная атака группы друзей на гигантского адского зверя",
-      "imageUrl": "https://images.unsplash.com/photo-1724529808495-8b7cf64e3e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxib3NzJTIwZmlnaHR8ZW58MHx8fHwxNzcwNTk3ODUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "boss fight"
+      "id": "screenshot-3",
+      "title": "Группа игроков сражается против босса",
+      "description": "Совместная атака на гигантского адского зверя.",
+      "imageUrl": "https://images.unsplash.com/photo-1581681240278-49c7744416df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxib3NzJTIwZmlnaHQlMjBnaWFudCUyMG1vbnN0ZXJ8ZW58MHx8fHwxNzcwNTk4MjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "boss fight giant monster"
     }
   ]
 }

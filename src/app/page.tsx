@@ -5,9 +5,10 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
+import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 
 const Section = ({ title, children, className }: { title: string; children: React.ReactNode; className?: string }) => (
-  <section className={cn("py-12 md:py-16", className)}>
+  <section className={cn("py-16 md:py-24", className)}>
     <div className="container mx-auto px-4 md:px-6">
       <h2 className="font-headline text-3xl md:text-4xl font-bold tracking-tight mb-8">
         <span className="text-accent mr-2">▌</span>{title}
@@ -27,26 +28,7 @@ export default function Home() {
     { emoji: '✨', text: 'Возможность играть вместе с друзьями' },
   ];
 
-  const screenshots = [
-    {
-      id: 'new-screenshot-1',
-      title: 'Демон пробегает мимо игрока',
-      description: 'Страшный демон несётся прямо на вас.',
-      image: PlaceHolderImages.find(img => img.id === 'new-screenshot-1'),
-    },
-    {
-      id: 'new-screenshot-2',
-      title: 'Игрок стреляет из гранатомёта',
-      description: 'Выстрел из гранатомёта разрывает группу врагов.',
-      image: PlaceHolderImages.find(img => img.id === 'new-screenshot-2'),
-    },
-    {
-      id: 'new-screenshot-3',
-      title: 'Группа игроков сражается против огромного босса',
-      description: 'Совместная атака группы друзей на гигантского адского зверя.',
-      image: PlaceHolderImages.find(img => img.id === 'new-screenshot-3'),
-    },
-  ];
+  const screenshots = PlaceHolderImages;
 
   const requirements = [
     { label: 'ОС', value: 'Windows 10+' },
@@ -58,6 +40,27 @@ export default function Home() {
 
   const stores = ['Steam', 'Epic Games Store', 'PlayStation Network', 'Xbox Live Marketplace'];
 
+  const reviews = [
+    {
+      name: "GamerPro",
+      source: "IGN",
+      quote: "Это именно тот адреналиновый взрыв, которого мы все ждали. HOOM возвращает лучшие традиции жанра!",
+      avatarUrl: "https://picsum.photos/seed/avatar1/100/100"
+    },
+    {
+      name: "HellSlayer_666",
+      source: "PC Gamer",
+      quote: "Кровь, кишки и демоны — идеальное сочетание. Разработчики знают, что нужно фанатам!",
+      avatarUrl: "https://picsum.photos/seed/avatar2/100/100"
+    },
+    {
+      name: "DoomFanatic",
+      source: "Steam Review",
+      quote: "Наконец-то достойный наследник DOOM. Быстро, брутально и невероятно весело.",
+      avatarUrl: "https://picsum.photos/seed/avatar3/100/100"
+    }
+  ];
+
   return (
     <div className="flex flex-col min-h-screen bg-background">
       <Header />
@@ -65,14 +68,14 @@ export default function Home() {
         <HeroSection />
 
         <div className="border-t border-primary/10">
-          <Section title="🎮 Что такое HOOM?">
+          <Section title="Что такое HOOM?">
             <p className="max-w-4xl">
               Это динамичный шутер от первого лица, наполненный кровью, мясом и ужасающими монстрами. Здесь тебя ждут адреналиновые битвы с самыми страшными существами ада, мощнейшее оружие и захватывающие уровни, созданные специально для фанатов старой школы FPS.
             </p>
           </Section>
         </div>
 
-        <div className="border-t border-primary/10">
+        <div className="border-t border-primary/10 bg-card/50">
           <Section title="Особенности игры">
             <ul className="grid md:grid-cols-2 gap-x-8 gap-y-4">
               {features.map((feature, i) => (
@@ -92,26 +95,51 @@ export default function Home() {
             </p>
             <div className="grid md:grid-cols-1 lg:grid-cols-3 gap-8">
               {screenshots.map((shot) => (
-                shot.image && (
-                  <Card key={shot.id} className="bg-card/70 backdrop-blur-sm border-primary/20 overflow-hidden group">
-                    <div className="aspect-video relative">
-                      <Image
-                        src={shot.image.imageUrl}
-                        alt={shot.description}
-                        fill
-                        className="object-cover transition-transform duration-500 group-hover:scale-105 filter saturate-150 hue-rotate-[-30deg] contrast-125 brightness-75"
-                        data-ai-hint={shot.image.imageHint}
-                        sizes="(max-width: 1024px) 100vw, 33vw"
-                      />
-                    </div>
-                    <CardContent className="p-4">
-                      <h3 className="font-headline text-xl font-bold">{shot.title}</h3>
-                      <p className="text-sm text-muted-foreground">{shot.description}</p>
-                    </CardContent>
-                  </Card>
-                )
+                <Card key={shot.id} className="bg-card/70 backdrop-blur-sm border-primary/20 overflow-hidden group">
+                  <div className="aspect-video relative">
+                    <Image
+                      src={shot.imageUrl}
+                      alt={shot.description}
+                      fill
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      data-ai-hint={shot.imageHint}
+                      sizes="(max-width: 1024px) 100vw, 33vw"
+                    />
+                  </div>
+                  <CardContent className="p-4">
+                    <h3 className="font-headline text-xl font-bold">{shot.title}</h3>
+                    <p className="text-sm text-muted-foreground">{shot.description}</p>
+                  </CardContent>
+                </Card>
               ))}
             </div>
+          </Section>
+        </div>
+        
+        <div className="border-t border-primary/10 bg-card/50">
+          <Section title="Отзывы">
+             <div className="relative grid md:grid-cols-3 gap-8">
+                <div className="absolute inset-0 bg-gradient-to-r from-primary/10 via-accent/10 to-primary/10 blur-3xl opacity-40 -z-10 animate-pulse"></div>
+                {reviews.map(review => (
+                   <Card key={review.name} className="bg-card/70 backdrop-blur-sm border-primary/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center gap-4 mb-4">
+                          <Avatar>
+                            <AvatarImage src={review.avatarUrl} alt={review.name} />
+                            <AvatarFallback>{review.name.charAt(0)}</AvatarFallback>
+                          </Avatar>
+                          <div>
+                            <p className="font-bold text-foreground">{review.name}</p>
+                            <p className="text-sm text-muted-foreground">{review.source}</p>
+                          </div>
+                        </div>
+                        <blockquote className="italic border-l-2 border-accent pl-4 text-foreground/80">
+                          "{review.quote}"
+                        </blockquote>
+                      </CardContent>
+                   </Card>
+                ))}
+              </div>
           </Section>
         </div>
 
@@ -132,7 +160,7 @@ export default function Home() {
         </div>
 
 
-        <div className="border-t border-primary/10">
+        <div className="border-t border-primary/10 bg-card/50">
           <Section title="Где купить HOOM">
             <p className="max-w-4xl mb-8">
               Купить игру можно на официальных цифровых площадках:

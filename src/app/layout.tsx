@@ -3,7 +3,7 @@ import { Toaster } from '@/components/ui/toaster';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'HOOM: Harcha DOOM',
+  title: 'HOOM',
   description: 'The official presentation site for the upcoming game HOOM.',
 };
 
