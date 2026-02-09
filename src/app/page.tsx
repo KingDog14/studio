@@ -30,14 +30,6 @@ export default function Home() {
 
   const screenshots = PlaceHolderImages;
 
-  const requirements = [
-    { label: 'ОС', value: 'Windows 10+' },
-    { label: 'Процессор', value: 'Intel Core i5 или AMD Ryzen 5' },
-    { label: 'Оперативная память', value: '8 ГБ RAM' },
-    { label: 'Графический процессор', value: 'NVIDIA GeForce GTX 960 / AMD Radeon RX 460' },
-    { label: 'Место на диске', value: '15 ГБ свободного пространства' },
-  ];
-
   const stores = ['Steam', 'Epic Games Store', 'PlayStation Network', 'Xbox Live Marketplace'];
 
   const reviews = [
@@ -62,7 +54,18 @@ export default function Home() {
   ];
 
   return (
-    <div className="flex flex-col min-h-screen bg-background">
+    <div className="flex flex-col min-h-screen bg-background relative overflow-hidden">
+      {/* Blood/3D Effects */}
+      <div className="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+        <div 
+          className="absolute -top-1/4 -left-1/4 w-1/2 h-1/2 bg-destructive/10 rounded-full animate-pulse"
+          style={{ filter: 'blur(100px)'}}
+        />
+        <div 
+          className="absolute -bottom-1/4 -right-1/4 w-1/2 h-1/2 bg-accent/10 rounded-full animate-pulse"
+          style={{ animationDelay: '2s', filter: 'blur(100px)'}}
+        />
+      </div>
       <Header />
       <main className="flex-grow">
         <HeroSection />
@@ -95,19 +98,18 @@ export default function Home() {
             </p>
             <div className="grid md:grid-cols-1 lg:grid-cols-3 gap-8">
               {screenshots.map((shot) => (
-                <Card key={shot.id} className="bg-card/70 backdrop-blur-sm border-primary/20 overflow-hidden group">
+                <Card key={shot.id} className="bg-card/70 backdrop-blur-sm border-primary/20 overflow-hidden group transition-all duration-300 hover:border-accent hover:shadow-2xl hover:shadow-accent/20 hover:-translate-y-2">
                   <div className="aspect-video relative">
                     <Image
                       src={shot.imageUrl}
                       alt={shot.description}
                       fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="object-cover transition-transform duration-500 group-hover:scale-110"
                       data-ai-hint={shot.imageHint}
                       sizes="(max-width: 1024px) 100vw, 33vw"
                     />
                   </div>
                   <CardContent className="p-4">
-                    <h3 className="font-headline text-xl font-bold">{shot.title}</h3>
                     <p className="text-sm text-muted-foreground">{shot.description}</p>
                   </CardContent>
                 </Card>
@@ -143,23 +145,6 @@ export default function Home() {
           </Section>
         </div>
 
-        <div className="border-t border-primary/10">
-          <Section title="Системные требования">
-            <p className="max-w-4xl mb-8">
-              Чтобы насладиться всеми прелестями HOOM, убедитесь, что ваш компьютер соответствует следующим требованиям:
-            </p>
-            <div className="grid md:grid-cols-2 gap-x-8 gap-y-4 max-w-4xl">
-              {requirements.map((req) => (
-                <div key={req.label} className="flex justify-between border-b border-dashed border-primary/20 pb-2">
-                  <span className="font-semibold text-foreground">{req.label}</span>
-                  <span>{req.value}</span>
-                </div>
-              ))}
-            </div>
-          </Section>
-        </div>
-
-
         <div className="border-t border-primary/10 bg-card/50">
           <Section title="Где купить HOOM">
             <p className="max-w-4xl mb-8">
@@ -181,9 +166,6 @@ export default function Home() {
 
       <footer className="py-8 bg-background border-t border-border mt-16">
         <div className="container mx-auto px-4 md:px-6 text-center text-muted-foreground">
-          <p>
-            <span className="font-bold">P.S.</span> Мы регулярно обновляем игру новыми уровнями, оружием и возможностями. Следите за нашими обновлениями и присоединяйтесь к нам в социальных сетях!
-          </p>
           <p className="text-sm text-muted-foreground/50 mt-4">
              &copy; {new Date().getFullYear()} Spicy Demon Studios. All rights reserved.
           </p>
