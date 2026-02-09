@@ -117,7 +117,7 @@ export default function Home() {
       <footer className="py-8 bg-background border-t border-border mt-16">
         <div className="container mx-auto px-4 md:px-6 text-center text-muted-foreground">
           <p className="text-sm text-muted-foreground/50 mt-4">
-             &copy; {new Date().getFullYear()} Spicy Demon Studios. All rights reserved.
+             &copy; {new Date().getFullYear()} STADO games studio. All rights reserved.
           </p>
         </div>
       </footer>
